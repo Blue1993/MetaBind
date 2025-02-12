@@ -1,0 +1,17 @@
+# * Data Process Setting
+  #* Path setting
+  root: '../data/'
+  process_name: 'MetaBind'
+  raw_file_formats: ['_DTA_data.tsv', '_info.pkl']
+  raw_dir_names: ['compound_graph', 'protein_graph']
+  processed_file_names: ['processed_data.pt','datakeys.pt']
+  node_feature_names: ['amino_acid_one_hot','expasy','meiler']
+  node_dssp_names: ['asa','phi','psi','NH_O_1_relidx','NH_O_1_energy','O_NH_1_relidx',
+                    'O_NH_1_energy','NH_O_2_relidx','NH_O_2_energy','O_NH_2_relidx','O_NH_2_energy']
+  has_edge_attr: False
+  has_esm: False
+  pdb_column: 'PDBIDs'
+  labels_column: 'Labels'
+  compounds_column: 'LigandCodes'
+  proteins_column: 'UniprotIDs'
+  interactions_columns: ['PDBIDs', 'LigandCodes']
