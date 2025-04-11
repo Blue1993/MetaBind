@@ -1,0 +1,30 @@
+#* Manipurated setting 
+  #! model settings
+  test_case_name: 'new_protein'
+  indepdent_encoders_param: [128, 128, 4, 4, 0.0, 0.0] 
+  binding_environment_encoder_param: [64, 64, 4, 128, 0.0] 
+  regressor_param: [0.1]
+  early_stop_patience: 20
+  optimizer: 'AdaBelief'
+  optimizer_param: [0.00005, False, 0.00000000005]
+  scheduler: 'ReduceLROnPlateau'
+  scheduler_param: [10, 0.1]
+  num_workers: 4
+  batch_size: 32
+  num_epoch: 200
+  seed: 0
+  
+#* condition setting 
+  data_config_path: './config/preprocess/new_protein.yaml'
+  train_dataset_index: './data/raw/protein_cluster_index.pkl'
+  log_path: './log'
+  checkpoint_path: './model'
+  results_path: './results'
+  train_dataset: 'train'
+  test_dataset: 'CASF2016 CASF2013 CSAR2014 CSAR2012 CSARset1 CSARset2 Astex'
+  num_fold: 3
+  fold: 0
+  metrics: 'MSE RMSE PCC'
+  save_model: True
+  cuda_name: 'cuda:0'
+  resume_training: False
